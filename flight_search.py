@@ -5,13 +5,12 @@ import requests
 
 load_dotenv()
 
-client_id = "psjcalsp7vY9M1mmQAxy99ClYvAMU6Jc"
-client_secret = "Ph6K9KeOs3wf7yaA"
-token_url = "https://test.api.amadeus.com/v1/security/oauth2/token"
+client_id = os.getenv('CLIENT_ID')
+client_secret = os.getenv('CLIENT_SECRET')
+token_url = os.getenv('TOKEN_URL')
 deal_url = "https://test.api.amadeus.com/v2/shopping/flight-offers"
 origin_location = "LON"
 stay_duration = 7
-# TOKEN = os.getenv("TOKEN")
 TOKEN = "To754tI988mhIpDQaFxClx4F94SV"
 
 class FlightSearch:

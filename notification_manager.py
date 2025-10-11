@@ -1,7 +1,11 @@
 from twilio.rest import Client
+from dotenv import load_dotenv
+import os
 
-account_sid = "ACaad388bf98001de96d95653fe6f7ee40"
-auth_token = "683561ef26edc885dc5b3827f8f49fdf"
+load_dotenv()
+
+account_sid = os.getenv('ACCOUNT_SID')
+auth_token = os.getenv('AUTH_TOKEN')
 
 class NotificationManager:
     #This class is responsible for sending notifications with the deal flight details.
